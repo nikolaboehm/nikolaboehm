@@ -1,6 +1,6 @@
 ## Hello there! 👋
 
-I'm a student at ![Freie Universität Berlin](https://www.fu-berlin.de/en/index.html), Germany, currently enrolled in the ![M.Sc. Cognitive Neuroscience Berlin program](https://www.ewi-psy.fu-berlin.de/en/study-courses/cognitive_neuroscience/index.html).
+I'm a student at [Freie Universität Berlin](https://www.fu-berlin.de/en/index.html), Germany, currently enrolled in the [M.Sc. Cognitive Neuroscience Berlin program](https://www.ewi-psy.fu-berlin.de/en/study-courses/cognitive_neuroscience/index.html).
 
 <!--
 **nikolaboehm/nikolaboehm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
